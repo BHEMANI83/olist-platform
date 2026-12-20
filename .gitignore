@@ -1,0 +1,32 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment variables & secrets (NEVER commit .env)
+.env
+.env.local
+
+# Raw datasets & local SQLite databases
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Trained model binaries
+models/*.joblib
+models/*.pkl
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
