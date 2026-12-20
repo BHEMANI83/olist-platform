@@ -12,6 +12,9 @@ __pycache__/
 
 # Raw datasets & local SQLite databases
 data/
+!frontend/src/data/
+!frontend/src/data/snapshot/
+!frontend/src/data/snapshot/*.json
 *.db
 *.db-wal
 *.db-shm
